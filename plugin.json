@@ -1,0 +1,17 @@
+{
+  "name": "api-graphql-schema-dataloader",
+  "displayName": "GraphQL Schema Design and N+1 Prevention with DataLoader (Thiết kế GraphQL Schema và Chống N+1 với DataLoader)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-graphql-schema-dataloader",
+  "homepage": "https://github.com/vbc-official",
+  "description": "GraphQL Schema Design and N+1 Prevention with DataLoader | Thiết kế GraphQL Schema và Chống N+1 với DataLoader - Thiết kế GraphQL schema hướng client với Relay connections",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-graphql-schema-dataloader (Thiết kế GraphQL Schema và Chống N+1 với DataLoader) to my current task",
+    "Validate inputs and checklist for api-graphql-schema-dataloader"
+  ]
+}
